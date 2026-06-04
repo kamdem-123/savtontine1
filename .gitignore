@@ -1,0 +1,10 @@
+# IDE settings
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Backend specific ignored files
+backend/node_modules/
+backend/.env

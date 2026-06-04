@@ -1,0 +1,50 @@
+name: savtontine1
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_secure_storage: ^9.0.0
+
+  # Icônes iOS style
+  cupertino_icons: ^1.0.8
+
+  # Caméra et utilitaires
+  camera: ^0.10.5+9
+  path_provider: ^2.1.2
+  path: ^1.8.3
+
+  # Gardés si vous en avez besoin pour autre chose
+  image_picker: ^1.0.7
+  permission_handler: ^11.3.0
+
+  # Fonts Google
+  google_fonts: ^6.2.1
+
+  # Gestion des dates et formats
+  intl: ^0.19.0
+
+  # Stockage local
+  shared_preferences: ^2.5.5
+
+  # Requêtes HTTP
+  http: ^1.2.0
+
+  # Partage de contenu
+  share_plus: ^10.0.0
+
+  # Base de données locale
+  sqflite: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
